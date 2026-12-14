@@ -1,4 +1,85 @@
 {
     "canciones": [
+         {
+            "titulo": "What Makes You Beautiful",
+            "artista": "One Direction",
+            "id": "34",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/one_direction-what_makes_you_beautiful.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/one_direction-what_makes_you_beautiful.jpg"
+        },
+        {
+            "titulo": "Shivers",
+            "artista": "Ed Sheeran",
+            "id": "33",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/ed_sheeran-shivers.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/ed_sheeran-shivers.jpg"
+        },
+        {
+            "titulo": "Photograph",
+            "artista": "Ed Sheeran",
+            "id": "32",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/ed_sheeran-photograph.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/ed_sheeran-photograph.jpg"
+        },
+        {
+            "titulo": "Ave María",
+            "artista": "David Bisbal",
+            "id": "22",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/david_bisbal-ave_maria.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/david_bisbal-ave_maria.jpg"
+        },
+        {
+            "titulo": "Happy",
+            "artista": "Pharrell Williams",
+            "id": "13",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/pharrell_williams-happy.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/pharrell_williams-happy.jpg"
+        },
+        {
+            "titulo": "Shape of you",
+            "artista": "Ed Sheeran",
+            "id": "8",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/ed_sheeran-shape_of_you.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/ed_sheeran-shape_of_you.jpg"
+        },
+        {
+            "titulo": "La promesa",
+            "artista": "Melendi",
+            "id": "7",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/melendi-la_promesa.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/melendi-la_promesa.jpg"
+        },
+        {
+            "titulo": "Hoy me levante",
+            "artista": "Andrey Serrano",
+            "id": "3",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/andrey_serrano-hoy_me_levante.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/andrey_serrano-hoy_me_levante.jpg"
+        },
+        {
+            "titulo": "Perfect",
+            "artista": "Ed Sheeran",
+            "id": "1",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/ed_sheeran-perfect.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/ed_sheeran-perfect.jpg"
+        }
     ]
 }

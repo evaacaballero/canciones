@@ -1,4 +1,40 @@
 {
     "canciones": [
+         {
+            "titulo": "Animals",
+            "artista": "Martin Garrix",
+            "id": "31",
+            "genero": "Electrónica",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/martin_garrix-animals.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/martin_garrix-animals.jpg"
+        },
+        {
+            "titulo": "Starboy",
+            "artista": "The Weeknd",
+            "id": "20",
+            "genero": "Electrónica",
+            "feat": "Daft Punk",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/the_weeknd-starboy.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/the_weeknd-starboy.jpg"
+        },
+        {
+            "titulo": "The Nights",
+            "artista": "Avicii",
+            "id": "19",
+            "genero": "Electrónica",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/avicii-the_nights.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/avicii-the_nights.jpg"
+        },
+        {
+            "titulo": "Hey Brother",
+            "artista": "Avicii",
+            "id": "5",
+            "genero": "Electrónica",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/avicii-hey_brother.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/avicii-hey_brother.jpg"
+        }
     ]
 }

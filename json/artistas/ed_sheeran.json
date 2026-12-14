@@ -1,0 +1,40 @@
+{
+    "canciones": [
+         {
+            "titulo": "Shivers",
+            "artista": "Ed Sheeran",
+            "id": "33",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/Matsuri978/Canciones/raw/main/canciones/ed_sheeran-shivers.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/Matsuri978/Canciones/main/caratulas/ed_sheeran-shivers.jpg"
+        },
+        {
+            "titulo": "Photograph",
+            "artista": "Ed Sheeran",
+            "id": "32",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/Matsuri978/Canciones/raw/main/canciones/ed_sheeran-photograph.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/Matsuri978/Canciones/main/caratulas/ed_sheeran-photograph.jpg"
+        },
+        {
+            "titulo": "Shape of you",
+            "artista": "Ed Sheeran",
+            "id": "8",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/Matsuri978/Canciones/raw/main/canciones/ed_sheeran-shape_of_you.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/Matsuri978/Canciones/main/caratulas/ed_sheeran-shape_of_you.jpg"
+        },
+        {
+            "titulo": "Perfect",
+            "artista": "Ed Sheeran",
+            "id": "1",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/Matsuri978/Canciones/raw/main/canciones/ed_sheeran-perfect.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/Matsuri978/Canciones/main/caratulas/ed_sheeran-perfect.jpg"
+        }
+    ]
+}

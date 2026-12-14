@@ -1,4 +1,13 @@
 {
     "canciones": [
+         {
+            "titulo": "Estoy bien",
+            "artista": "PANTHER",
+            "id": "23",
+            "genero": "RyB",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/panther-estoy_bien.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/panther-estoy_bien.jpg"
+        }
     ]
 }

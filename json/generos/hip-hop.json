@@ -1,4 +1,13 @@
 {
     "canciones": [
+         {
+            "titulo": "Lady Killers II",
+            "artista": "G-Eazy",
+            "id": "2",
+            "genero": "Hip-hop",
+            "feat": "Christoph Andersson",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/g-eazy-lady_killers_ii.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/g-eazy-lady_killers_ii.jpg"
+        }
     ]
 }

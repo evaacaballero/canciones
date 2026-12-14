@@ -1,0 +1,22 @@
+{
+    "canciones": [
+         {
+            "titulo": "Homer vs Peter",
+            "artista": "Keyblade",
+            "id": "26",
+            "genero": "Rap",
+            "feat": "Zarcort",
+            "urlcancion": "https://github.com/Matsuri978/Canciones/raw/main/canciones/keyblade-homer_vs_peter.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/Matsuri978/Canciones/main/caratulas/keyblade-homer_vs_peter.jpg"
+        },
+        {
+            "titulo": "Finn vs Mordecai",
+            "artista": "Keyblade",
+            "id": "25",
+            "genero": "Rap",
+            "feat": "Kinox y Vau Boy",
+            "urlcancion": "https://github.com/Matsuri978/Canciones/raw/main/canciones/keyblade-finn_vs_mordecai.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/Matsuri978/Canciones/main/caratulas/keyblade-finn_vs_mordecai.jpg"
+        }
+    ]
+}

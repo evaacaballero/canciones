@@ -3,7 +3,7 @@
         {
             "titulo": "Cry for me",
             "artista": "The Weeknd",
-            "id": "0",
+            "id": "37",
             "genero": "Alternativa",
             "feat": "",
             "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/the_weeknd-cry_for_me.mp3",
@@ -12,7 +12,7 @@
         {
             "titulo": "I can't fucking sing",
             "artista": "The Weeknd",
-            "id": "1",
+            "id": "36",
             "genero": "Alternativa",
             "feat": "",
             "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/the_weeknd-i_cant_fucking_sing.mp3",
@@ -21,11 +21,56 @@
         {
             "titulo": "São Paulo",
             "artista": "The Weeknd",
-            "id": "2",
+            "id": "35",
             "genero": "Alternativa",
             "feat": "Anitta",
             "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/the_weeknd-sao_paulo.mp3",
             "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/the_weeknd-hurry_up_tomorrow.jpg"
+        },
+        {
+            "titulo": "Sweater Weather",
+            "artista": "The Neighbourhood",
+            "id": "21",
+            "genero": "Alternativa",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/the_neighbourhood-sweater_weather.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/the_neighbourhood-sweater_weather.jpg"
+        },
+        {
+            "titulo": "Flawless",
+            "artista": "The Neighbourhood",
+            "id": "18",
+            "genero": "Alternativa",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/the_neighbourhood-flawless.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/the_neighbourhood-flawless.jpg"
+        },
+        {
+            "titulo": "Two Moons",
+            "artista": "BoyWithUke",
+            "id": "14",
+            "genero": "Alternativa",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/boywithuke-two_moons.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/boywithuke-two_moons.jpg"
+        },
+        {
+            "titulo": "Let Her Go",
+            "artista": "Passenger",
+            "id": "11",
+            "genero": "Alternativa",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/passenger-let_her_go.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/passenger-let_her_go.jpg"
+        },
+        {
+            "titulo": "Afraid",
+            "artista": "The Neighbourhood",
+            "id": "10",
+            "genero": "Alternativa",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/the_neighbourhood-afraid.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/the_neighbourhood-afraid.jpg"
         }
     ]
 }

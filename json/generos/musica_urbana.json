@@ -1,4 +1,22 @@
 {
     "canciones": [
+         {
+            "titulo": "Otra Noche más",
+            "artista": "Rusher King",
+            "id": "15",
+            "genero": "Música Urbana",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/rusher_king-otra_noche_mas.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/rusher_king-otra_noche_mas.jpg"
+        },
+        {
+            "titulo": "Te encontré",
+            "artista": "El Vega",
+            "id": "9",
+            "genero": "Música Urbana",
+            "feat": "Lil Silvio",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/el_vega-te_encontre.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/el_vega-te_encontre.jpg"
+        }
     ]
 }

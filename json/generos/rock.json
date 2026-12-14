@@ -1,4 +1,58 @@
 {
     "canciones": [
+         {
+            "titulo": "Animals",
+            "artista": "Marron 5",
+            "id": "30",
+            "genero": "Rock",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/marron_5-animals.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/marron_5-animals.jpg"
+        },
+        {
+            "titulo": "Barbie de extrarradio",
+            "artista": "Melendi",
+            "id": "17",
+            "genero": "Rock",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/melendi-barbie_de_extrarradio.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/melendi-barbie_de_extrarradio.jpg"
+        },
+        {
+            "titulo": "Amorfoda",
+            "artista": "Bad Bunny",
+            "id": "16",
+            "genero": "Rock",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/bad_bunny-amorfoda.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/bad_bunny-amorfoda.jpg"
+        },
+        {
+            "titulo": "Por la boca vive el pez",
+            "artista": "Fito y Fitipaldis",
+            "id": "12",
+            "genero": "Rock",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/fito_y_fitipaldis-por_la_boca_vive_el_pez.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/fito_y_fitipaldis-por_la_boca_vive_el_pez.jpg"
+        },
+        {
+            "titulo": "Como Camarón",
+            "artista": "Estopa",
+            "id": "6",
+            "genero": "Rock",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/estopa-como_camaron.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/estopa-como_camaron.jpg"
+        },
+        {
+            "titulo": "Devuélveme a mi chica",
+            "artista": "Hombres G",
+            "id": "4",
+            "genero": "Rock",
+            "feat": "",
+            "urlcancion": "https://github.com/evaacaballero/canciones/raw/main/canciones/hombres_g-devuelveme_a_mi_chica.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/evaacaballero/canciones/main/caratulas/hombres_g-devuelveme_a_mi_chica.jpg"
+        }
     ]
 }

@@ -1,0 +1,13 @@
+{
+    "canciones": [
+         {
+            "titulo": "Photograph",
+            "artista": "Ed Sheeran",
+            "id": "32",
+            "genero": "Pop",
+            "feat": "",
+            "urlcancion": "https://github.com/Matsuri978/Canciones/raw/main/canciones/ed_sheeran-photograph.mp3",
+            "urlcaratula": "https://raw.githubusercontent.com/Matsuri978/Canciones/main/caratulas/ed_sheeran-photograph.jpg"
+        }
+    ]
+}
